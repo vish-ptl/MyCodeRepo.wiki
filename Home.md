@@ -1,4 +1,4 @@
-On the POC side of things, here is my suggestion on how we should be handling POC's.
+# On the POC side 
 1. Know your customer (60-70% of the POC effort should go in this)
 - Who is the customer, What business they are into
 - What is the problem they are trying to solve
@@ -13,7 +13,7 @@ On the POC side of things, here is my suggestion on how we should be handling PO
 3. Track success
 - Convert the POC into a business deal
 
-On the product side, here is a list of improvement areas (few of the below items are the ideas from others, but wanted to keep it here in the list to make it complete)
+# On the product side
 1) Product naming conventions & packaging. Naming / renaming of the product can't be done on the fly. There are quite a few in the product which refers to OES terminology, including documentation. If we rename it to ISD we need to plan such product transformation in a planned way, ie., attaching the product renaming to a release, so that the necessary documentation & product UI are all aligned to the new name.
 2) Product is not self-intuitive, Self-navigable. Upon login we show the Dashboard (this should be set thru configuration, as to which user wants to see what page at login and no user would have thought that creating a new application is a part of the product setup tab. Harness or other products makes the feature flow of their product so intuitive, I mean, when I login I get a list of applications I own, after creating a new application it prompts me to create pipelines, then prompts me to add integrations. With the latest marketing terminology, we are using the terms like ISD, Autopilot etc, the same should be reflected in the product.
 3) Customers already feel lost using the product, and documentation is not at their rescue to help them out. If the product is self-navigable then hardly any user would feel the need of proper documentation. In such cases, documentation is required only if the user is stuck or needs some specific help. I don't mean, documentation is not required for a product.
