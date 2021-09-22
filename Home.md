@@ -1,17 +1,17 @@
 On the POC side of things, here is my suggestion on how we should be handling POC's.
 1. Know your customer (60-70% of the POC effort should go in this)
-1. > > > > * > Who is the customer, What business they are into
-> > > > * > 1. What is the problem they are trying to solve
-> > > > * > 1. Understand their CI-CD environment, tool set involved
-> > > > * > 1. Set the expectation with them on what we will do and how we will do, set the expectation on the timelines before hand
-> > > > * > 1. Understand their security policies, restrictions, SOD etc
-> > > > * > 1. Differentiate between POC & Actual implementation (POC is just a working instance on some K8s cluster to see the product working, not necessarily to make it work in customers environment. Actual Implementation of the product is where we make the product work in the customers environment, considering their different IT & Security policies)
-1. Execute the POC
-1. Execute exactly as what was said
-1. KOTS based execution for POC
-1. POC should not be a exercise of making our product work in their environment, rather it should be to track whether we meeting the expectations set
-1. Track success
-1. Convert the POC into a business deal
+- Who is the customer, What business they are into
+- What is the problem they are trying to solve
+- Understand their CI-CD environment, tool set involved
+- Set the expectation with them on what we will do and how we will do, set the expectation on the timelines before hand
+- Understand their security policies, restrictions, SOD etc
+- Differentiate between POC & Actual implementation (POC is just a working instance on some K8s cluster to see the product working, not necessarily to make it work in customers environment. Actual Implementation of the product is where we make the product work in the customers environment, considering their different IT & Security policies)
+2. Execute the POC
+- Execute exactly as what was said
+- KOTS based execution for POC
+- POC should not be a exercise of making our product work in their environment, rather it should be to track whether we meeting the expectations set
+3. Track success
+- Convert the POC into a business deal
 
 On the product side, here is a list of improvement areas (few of the below items are the ideas from others, but wanted to keep it here in the list to make it complete)
 Product naming conventions & packaging. Naming / renaming of the product can't be done on the fly. There are quite a few in the product which refers to OES terminology, including documentation. If we rename it to ISD we need to plan such product transformation in a planned way, ie., attaching the product renaming to a release, so that the necessary documentation & product UI are all aligned to the new name.
