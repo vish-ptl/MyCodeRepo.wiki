@@ -24,3 +24,11 @@ Execute the following command:
 `$choco install kubernetes-helm`
 - Install 'git' using the following command
 `$choco install git`
+
+## If you are Linux machine 
+- install-using-native-package-management following the instructions provided in 
+`https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/`
+- Install helm using the following the instructions provided in 
+`https://helm.sh/docs/intro/install/and follow the instruction provided below`
+- Install 'git' using the following command
+`$choco install git`
