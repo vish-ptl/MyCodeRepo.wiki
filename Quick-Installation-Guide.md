@@ -13,7 +13,7 @@ You should have internet access and should be able to access github.com, docker.
 ## If you are using Windows machine
 Execute the following command in Powershell (running in administrator mode)
 
-`Set-ExecutionPolicy Bypass -Scope Process -Force; `iex ((New-Object System.Net.WebClient).DownloadString('http://chocolatey.org/install.psl'))` 
+`Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('http://chocolatey.org/install.psl'))` 
 
 Execute the following command:
 - Install 'Curl' using the following command 
