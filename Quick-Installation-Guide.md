@@ -37,5 +37,6 @@ Execute the following command:
 1) You should have access to a kubernetes cluster with at least 2 nodes, with each node having 8 CPU + 32 GB RAM
 2) Ensure that the kubeconfig file is named as "config" and is copied to .kube folder in your machine
 3) You should have the NGINX Ingress Controller already available in the cluster; if not, install the same using the following instructions.
-4) Check whether 'cert-manager' already installed in the cluster or not by running `$kubectl get pods --namespace cert-manager`
+4) Check whether 'cert-manager' already installed in the cluster or not by running 
+`$kubectl get pods --namespace cert-manager`
 5) If not installed, you the following commands to install the 'cert-manager'
