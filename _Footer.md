@@ -1,1 +1,1 @@
-Copyright content....hahahahaha
+Copyright content (For personal use)
